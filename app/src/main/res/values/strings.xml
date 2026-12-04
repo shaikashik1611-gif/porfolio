@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Portfolio</string>
+
+    <!-- Navigation & Theme -->
+    <string name="brand_monogram">AR.</string>
+    <string name="nav_intro">Intro</string>
+    <string name="nav_education">Education</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_resume">Resume</string>
+    <string name="nav_contact">Contact</string>
+    <string name="toggle_theme_light">Switch to light mode</string>
+    <string name="toggle_theme_dark">Switch to dark mode</string>
+
+    <!-- Section Index Headers -->
+    <string name="section_tag_intro">01 / INTRODUCTION</string>
+    <string name="section_tag_education">02 / EDUCATION</string>
+    <string name="section_tag_skills">03 / TECHNICAL SKILLS</string>
+    <string name="section_tag_projects">04 / FEATURED PROJECTS</string>
+    <string name="section_tag_resume">05 / RESUME &amp; EXPERIENCE</string>
+    <string name="section_tag_contact">06 / GET IN TOUCH</string>
+
+    <!-- Hero / Introduction -->
+    <string name="hero_status_available">Available for new opportunities</string>
+    <string name="hero_cta_projects">View Projects</string>
+    <string name="hero_cta_contact">Contact Me</string>
+    <string name="hero_cta_resume">Resume PDF</string>
+    <string name="cd_profile_photo">Profile portrait of Alex Rivera</string>
+
+    <!-- Education -->
+    <string name="education_title">Academic Background</string>
+    <string name="education_coursework_label">KEY COURSEWORK</string>
+    <string name="education_gpa_label">GPA</string>
+
+    <!-- Skills -->
+    <string name="skills_title">Core Stack &amp; Tooling</string>
+    <string name="skills_subtitle">Production-tested technologies across frontend, backend, cloud infrastructure, and developer tooling.</string>
+    <string name="skills_filter_all">All</string>
+
+    <!-- Projects -->
+    <string name="projects_title">Selected Work</string>
+    <string name="projects_subtitle">End-to-end systems engineered for speed, reliability, and intuitive developer experience.</string>
+    <string name="project_btn_github">GitHub</string>
+    <string name="project_btn_demo">Live Demo</string>
+    <string name="project_btn_details">Case Study</string>
+    <string name="project_sheet_highlights">KEY HIGHLIGHTS</string>
+    <string name="project_sheet_stack">TECHNOLOGY STACK</string>
+    <string name="project_sheet_close">Close</string>
+
+    <!-- Resume -->
+    <string name="resume_title">Experience Timeline</string>
+    <string name="resume_subtitle">Track record of shipping high-availability systems and leading full-stack architecture.</string>
+    <string name="resume_download_button">Download Resume (PDF)</string>
+    <string name="resume_downloading">Generating resume.pdf…</string>
+    <string name="resume_file_badge">/resume.pdf</string>
+    <string name="resume_open_action">Open PDF</string>
+    <string name="resume_share_action">Share</string>
+    <string name="resume_saved_message">Saved resume.pdf to Downloads</string>
+    <string name="resume_error_message">Could not generate resume.pdf</string>
+    <string name="resume_no_pdf_viewer">Saved resume.pdf — install a PDF viewer to preview</string>
+
+    <!-- Contact -->
+    <string name="contact_title">Let\'s Build Together</string>
+    <string name="contact_subtitle">Have a role, architecture challenge, or collaboration in mind? Send a message or connect directly.</string>
+    <string name="contact_direct_links">DIRECT CHANNELS</string>
+    <string name="contact_email_label">Email</string>
+    <string name="contact_linkedin_label">LinkedIn</string>
+    <string name="contact_github_label">GitHub</string>
+    <string name="contact_copy_email">Copy email address</string>
+    <string name="contact_email_copied">Email address copied to clipboard</string>
+    <string name="contact_form_title">Send a Message</string>
+    <string name="contact_field_name">Your Name</string>
+    <string name="contact_field_email">Email Address</string>
+    <string name="contact_field_subject">Subject</string>
+    <string name="contact_field_message">Message</string>
+    <string name="contact_submit_button">Send Message</string>
+    <string name="contact_open_email_app">Open in Email App</string>
+    <string name="contact_send_another">Send Another Message</string>
+    <string name="contact_success_title">Message Ready &amp; Logged</string>
+    <string name="contact_success_body">Thanks for reaching out! Your message has been formatted and is ready to dispatch via your email client.</string>
+    <string name="contact_error_name">Please enter your name.</string>
+    <string name="contact_error_email">Please enter a valid email address.</string>
+    <string name="contact_error_message">Please write a message (at least 10 characters).</string>
+    <string name="link_open_fallback">No app available to open %1$s</string>
+
+    <!-- Footer -->
+    <string name="footer_copyright">© 2026 Alex Rivera · Engineered with precision</string>
+    <string name="footer_back_to_top">Top</string>
+</resources>

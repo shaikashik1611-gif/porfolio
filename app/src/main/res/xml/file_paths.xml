@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="resume_pdfs"
+        path="resume/" />
+    <files-path
+        name="resume_files"
+        path="resume/" />
+</paths>

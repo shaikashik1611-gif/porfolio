@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio",
+  "description": "A modern, responsive developer portfolio app with sticky section navigation, dark/light theme toggle, education, categorized skills, project showcase, experience timeline with PDF resume download, and interactive contact form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
